@@ -1,6 +1,6 @@
 A short introduction to the Pandoc document processing tool for newbies.
 
-## What is Pandoc?
+# What is Pandoc?
 
 To paraphrase the Pandoc [manual page](https://pandoc.org/MANUAL.html):
 
@@ -22,16 +22,32 @@ This wiki page is written in markdown, so let's convert it to HTML
 1. Get a copy of this page. The easiest option is to run the command
 
 ```
-wget https://raw.githubusercontent.com/wiki/alecthegeek/pandoc-intro/Home.md
+wget -p https://raw.githubusercontent.com/wiki/alecthegeek/pandoc-intro/Home.md
 ```
+
+(use the `-p` option to overwrire the file if it already exists)
 
 2. Now run command
 
 ```
-pandoc -f markdown -t html -o index.html Home.md 
+pandoc -f gfm -t html -o index.html Home.md 
+```
+(`gfm` is GitHub flavoured markdown)
+
+If you open the `index.html` file your browser you should see a simple web page with the correct headings and links.
+
+## Convert Markdown to Docbook 5
+
+```
+pandoc -f gfm -t docbook5 -o Home.db5 Home.md 
 ```
 
-If you open the index.html file your browser yuo should see a simple web page with the correct headings and links.
+Open the file `Home.db5 to verify you have created an XML based Dockbook file.
+
+**Tip**: To see a list of the formats Pandoc supports run the commands `pandoc --list-input-formats` and `pandoc --list-output-formats`
+
+## Convert Microsoft Word docx file to markdown
+
 
 
 #TODO: Add more examples
