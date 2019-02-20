@@ -46,12 +46,17 @@ Open the file `Home.db5 to verify you have created an XML based Dockbook file.
 
 **Tip**: To see a list of the formats Pandoc supports run the commands `pandoc --list-input-formats` and `pandoc --list-output-formats`
 
-## Convert Microsoft Word docx file to markdown
+## Convert Microsoft Word docx file to Markdown
 
+You can find a Word document [here](https://github.com/alecthegeek/doc-api-old-skool/blob/master/ConvertingWordDocumentsIntoMarkdown.docx) that documents the process
 
+## Markdown content to a PDF file
 
-#TODO: Add more examples
+```
+pandoc -t latex -f markdown file.pmd -o file.pdf
+```
 
+**NOTE**: You will need LaTeX installed on your system for this to work. The [TeX Live](https://www.tug.org/texlive/) distribution is an option if you don't have LaTeX already installed.
 
 
 
