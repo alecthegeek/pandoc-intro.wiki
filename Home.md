@@ -30,7 +30,7 @@ wget -p https://raw.githubusercontent.com/wiki/alecthegeek/pandoc-intro/Home.md
 2. Now run command
 
 ```
-pandoc -f gfm -t html -o index.html Home.md 
+pandoc -f gfm Home.md  -t html -o index.html 
 ```
 (`gfm` is GitHub flavoured markdown)
 
@@ -39,7 +39,7 @@ If you open the `index.html` file your browser you should see a simple web page 
 ## Convert Markdown to Docbook 5
 
 ```
-pandoc -f gfm -t docbook5 -o Home.db5 Home.md 
+pandoc -f gfm Home.md -t docbook5 -o Home.db5
 ```
 
 Open the file `Home.db5 to verify you have created an XML based Dockbook file.
@@ -53,10 +53,11 @@ You can find a Word document [here](https://github.com/alecthegeek/doc-api-old-s
 ## Markdown content to a PDF file
 
 ```
-pandoc -t latex -f markdown file.pmd -o file.pdf
+pandoc -f markdown file.pmd -o file.pdf  
 ```
 
-**NOTE**: You will need LaTeX installed on your system for this to work. The [TeX Live](https://www.tug.org/texlive/) distribution is an option if you don't have LaTeX already installed.
+**NOTE**: You will need LaTeX installed on your system for this to work. The [TeX Live](https://www.tug.org/texlive/) distribution is available if you don't have LaTeX already installed
+(Note: MacOS users should install [MacTeX](https://www.tug.org/mactex/index.html) instead)
 
 
 
