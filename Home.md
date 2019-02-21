@@ -49,11 +49,11 @@ Open the file `Home.db5 to verify you have created an XML based Dockbook file.
 ## Convert Microsoft Word docx file to Markdown
 
 You can find a Word document [here](https://github.com/alecthegeek/doc-api-old-skool/blob/master/ConvertingWordDocumentsIntoMarkdown.docx) that documents the process.
-(The fast download option
+The quick download command
 
 ```
 wget -p https://raw.githubusercontent.com/alecthegeek/doc-api-old-skool/master/ConvertingWordDocumentsIntoMarkdown.docx
-```)
+```
 
 ## Markdown content to a PDF file
 
