@@ -82,7 +82,7 @@ MacOS users should install [MacTeX](https://www.tug.org/mactex/index.html) inste
 This example uses the content generated in the previous example
 
 ```
-pandoc -f markdown file.pmd --pdf-engine=/usr/bin/pdflatex -o file.pdf  
+pandoc -f markdown file.pmd --pdf-engine=pdflatex -o file.pdf  
 ```
 
 and examine the output file file.pdf
