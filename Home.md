@@ -12,7 +12,8 @@ There will be a link to some slides here #TODO
 # Examples
 
 In order to follow these exercises you need to [install Pandoc](https://pandoc.org/installing.html)
-on your workstation. You will also find it useful to have wget installed (or you can use cURL)
+on your workstation. You will also find it useful to use `wget`
+(MacOS and Linux users should already have it, find `wget` for Windows [here](http://gnuwin32.sourceforge.net/packages/wget.htm))
 
 
 ## Convert Markdown to HTML
