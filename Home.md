@@ -1,4 +1,4 @@
-A short introduction to the Pandoc document processing tool for newbies.
+A short introduction to the Pandoc document processing tool for n00bs.
 
 # What is Pandoc?
 
@@ -22,10 +22,10 @@ This wiki page is written in markdown, so let's convert it to HTML
 1. Get a copy of this page. The easiest option is to run the command
 
 ```
-wget -p https://raw.githubusercontent.com/wiki/alecthegeek/pandoc-intro/Home.md
+wget -N https://raw.githubusercontent.com/wiki/alecthegeek/pandoc-intro/Home.md
 ```
 
-(use the `-p` option to overwrire the file if it already exists)
+(use the `-N` option to overwrite the file if it already exists and is out of date)
 
 2. Now run command
 
@@ -49,20 +49,35 @@ Open the file `Home.db5 to verify you have created an XML based Dockbook file.
 ## Convert Microsoft Word docx file to Markdown
 
 You can find a Word document [here](https://github.com/alecthegeek/doc-api-old-skool/blob/master/ConvertingWordDocumentsIntoMarkdown.docx) that documents the process.
-The quick download command
+The easy download command is
 
 ```
-wget -p https://raw.githubusercontent.com/alecthegeek/doc-api-old-skool/master/ConvertingWordDocumentsIntoMarkdown.docx
+wget -N https://raw.githubusercontent.com/alecthegeek/doc-api-old-skool/master/ConvertingWordDocumentsIntoMarkdown.docx
 ```
 
-## Markdown content to a PDF file
-
 ```
-pandoc -f markdown file.pmd -o file.pdf  
+pandoc -f docx ConvertingWordDocumentsIntoMarkdown.docx  -t markdown -o file.pmd
 ```
 
-**NOTE**: You will need LaTeX installed on your system for this to work. The [TeX Live](https://www.tug.org/texlive/) distribution is available if you don't have LaTeX already installed
-(Note: MacOS users should install [MacTeX](https://www.tug.org/mactex/index.html) instead)
+This creates a file in Pandoc flavoured Markdown format
 
+In MS Word the easiest way to export all the images is via “Save As” and using a file format of “Web Page (filtered)”. Use a filename of “`images.html`” an all the images in the document will then be exported to a subdirectory called “`images.fld`”. (Note that these options may be different depending on the version of MS Word you are using.)
 
+Now edit the markdown file to add links to the exported images.
+Depending on the complexity of you Word document you may need to make other
+manual edits.
 
+To check the content the easiest option is to convert the markdown to a PDF file for review. See below
+
+## Convert Pandoc flavoured Markdown content to a PDF file
+
+**NOTE**: You will need LaTeX installed on your system for this to work. The [TeX Live](https://www.tug.org/texlive/) distribution is available if you don't have LaTeX already installed.
+MacOS users should install [MacTeX](https://www.tug.org/mactex/index.html) instead
+
+This example uses the content generated in the previous example
+
+```
+pandoc -f markdown file.pmd --pdf-engine=/usr/bin/pdflatex -o file.pdf  
+```
+
+and examine the output file file.pdf
