@@ -62,11 +62,15 @@ pandoc -f docx ConvertingWordDocumentsIntoMarkdown.docx  -t markdown -o file.pmd
 
 This creates a file in Pandoc flavoured Markdown format
 
-In MS Word the easiest way to export all the images is via “Save As” and using a file format of “Web Page (filtered)”. Use a filename of “`images.html`” an all the images in the document will then be exported to a subdirectory called “`images.fld`”. (Note that these options may be different depending on the version of MS Word you are using.)
+In MS Word the easiest way to export all the images is via “Save As” and using a file format of “Web Page (filtered)”. Note that these options may be different depending on the version of MS Word you are using.
 
-Now edit the markdown file to add links to the exported images.
-Depending on the complexity of you Word document you may need to make other
-manual edits.
+**TIP**: Use a save filename of “`images.html`” an all the images in the document will then be exported to a subdirectory called “`images.fld`”.
+
+Now edit the markdown file to add links to the exported images. For instance
+
+`![Pandoc Workflow](images.fld/image001.png “MS Word files being filtered by Pandoc into Markdown”)`
+
+Depending on the complexity of you Word document you may need to make other manual edits as well
 
 To check the content the easiest option is to convert the markdown to a PDF file for review. See below
 
