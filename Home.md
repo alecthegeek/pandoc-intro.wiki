@@ -6,14 +6,14 @@ To paraphrase the Pandoc [manual page](https://pandoc.org/MANUAL.html):
 
     "Pandoc is command-line tool for converting from one markup format to another"
 
-
 There will be a link to some slides here #TODO
 
 # Examples
 
 In order to follow these exercises you need to [install Pandoc](https://pandoc.org/installing.html)
-on your workstation. You will also find it useful to use `wget`
-(MacOS and Linux users should already have it, find `wget` for Windows [here](http://gnuwin32.sourceforge.net/packages/wget.htm))
+on your workstation. You will also find it useful to use `wget`.
+MacOS, Linux and Windows PowerShell users should already have it installed,
+if you are using `cmd` on Windows you can find `wget` for Windows [here](http://gnuwin32.sourceforge.net/packages/wget.htm))
 
 
 ## Convert Markdown to HTML
@@ -23,7 +23,7 @@ This wiki page is written in markdown, so let's convert it to HTML
 1. Get a copy of this page. The easiest option is to run the command
 
 ```
-wget -N https://raw.githubusercontent.com/wiki/alecthegeek/pandoc-intro/Home.md
+wget -O Home.md https://raw.githubusercontent.com/wiki/alecthegeek/pandoc-intro/Home.md
 ```
 
 (use the `-N` option to overwrite the file if it already exists and is out of date)
@@ -33,6 +33,7 @@ wget -N https://raw.githubusercontent.com/wiki/alecthegeek/pandoc-intro/Home.md
 ```
 pandoc -f gfm Home.md  -t html -o index.html 
 ```
+
 (`gfm` is GitHub flavoured markdown)
 
 If you open the `index.html` file your browser you should see a simple web page with the correct headings and links.
@@ -53,13 +54,11 @@ You can find a Word document [here](https://github.com/alecthegeek/doc-api-old-s
 The easy download command is
 
 ```
-wget -N https://raw.githubusercontent.com/alecthegeek/doc-api-old-skool/master/ConvertingWordDocumentsIntoMarkdown.docx
+wget -O ConvertingWordDocumentsIntoMarkdown.docx https://raw.githubusercontent.com/alecthegeek/doc-api-old-skool/master/ConvertingWordDocumentsIntoMarkdown.docx
 ```
-
 
 Create a text file in Pandoc flavoured Markdown format. This exports the textual information
 from the `.docx` file
-
 
 ```
 pandoc -f docx ConvertingWordDocumentsIntoMarkdown.docx  -t markdown -o file.pmd
