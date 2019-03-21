@@ -26,8 +26,6 @@ This wiki page is written in markdown, so let's convert it to HTML
 wget -O Home.md https://raw.githubusercontent.com/wiki/alecthegeek/pandoc-intro/Home.md
 ```
 
-(use the `-N` option to overwrite the file if it already exists and is out of date)
-
 2. Now run command
 
 ```
