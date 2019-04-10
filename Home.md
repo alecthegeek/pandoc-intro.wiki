@@ -6,7 +6,7 @@ To paraphrase the Pandoc [manual page](https://pandoc.org/MANUAL.html):
 
     "Pandoc is command-line tool for converting from one markup format to another"
 
-There will be a link to some slides here #TODO
+There are some slides [here](https://docs.google.com/presentation/d/e/2PACX-1vTgqXyZtGq5Fnl3i7cW9ayAa48GZZyr8n5EyMzpzdv8y5eaHt5EwpT7PoI1D-KHNK339E3xficX9g22/pub?start=false&loop=false) 
 
 # Examples
 
